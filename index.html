@@ -1,0 +1,1069 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>noc:pilot — On-Premise Switch Operations &amp; Compliance Platform</title>
+  <meta
+    name="description"
+    content="Clean, 100% on-premise switch operations for 10–200 enterprise switches. Live 24-port faceplates, stacking telemetry, encrypted credentials, and compliance PDF reports."
+  />
+  <meta property="og:title" content="noc:pilot — On-Premise Switch Operations &amp; Compliance Platform" />
+  <meta
+    property="og:description"
+    content="Runs locally on Windows Server or VM in minutes — 100% offline &amp; zero cloud. Multi-vendor switch faceplates, stacking, and automated compliance."
+  />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="/assets/aistudio/nocp-icon-full-logo_10257995.png" />
+
+  <link rel="icon" type="image/png" href="/assets/aistudio/nocp-mark_0d1b5fe8.png" />
+  <link rel="apple-touch-icon" href="/assets/aistudio/nocp-mark_0d1b5fe8.png" />
+
+  <!-- Google Fonts: Plus Jakarta Sans (EN), Cairo (AR RTL), JetBrains Mono (Technical) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <!-- ======================================================================
+       STICKY SERENE WHITE NAVBAR
+       ====================================================================== -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <div class="header-brand-wrap">
+        <a href="#top" class="brand-link" aria-label="noc:pilot Home">
+          <img
+            src="/assets/aistudio/nocp-logo-full_879f5b20.png"
+            alt="noc:pilot"
+            class="brand-logo-img"
+            height="28"
+          />
+        </a>
+        <span class="version-pill ltr-inline" data-i18n="nav.version">v5.9 On-Premise</span>
+      </div>
+
+      <nav class="primary-nav" aria-label="Primary Navigation">
+        <a href="#preview" class="nav-link" data-i18n="nav.preview">Live Preview</a>
+        <a href="#features" class="nav-link" data-i18n="nav.features">Features</a>
+        <a href="#pricing" class="nav-link" data-i18n="nav.pricing">Comparison &amp; Pricing</a>
+        <a href="#trial" class="nav-link" data-i18n="nav.faq">FAQ</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="lang-switch" role="group" aria-label="Language Switcher">
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="true">EN</button>
+          <button type="button" class="lang-btn" data-lang="ar" aria-pressed="false">العربية</button>
+        </div>
+
+        <a href="#trial" class="btn btn-secondary btn-sm header-demo-desktop" data-prefill-mode="demo" data-i18n="nav.demo">
+          5-Min Demo
+        </a>
+        <a href="#trial" class="btn btn-primary btn-sm header-cta-desktop" data-prefill-mode="trial" data-i18n="nav.trial">
+          Get Trial License
+        </a>
+
+        <button
+          type="button"
+          class="mobile-menu-toggle"
+          id="mobileMenuToggle"
+          aria-expanded="false"
+          aria-controls="mobileDrawer"
+          aria-label="Toggle navigation menu"
+        >
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="4" y1="7" x2="20" y2="7" />
+            <line x1="4" y1="12" x2="20" y2="12" />
+            <line x1="4" y1="17" x2="20" y2="17" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer" id="mobileDrawer">
+      <div class="mobile-nav-list">
+        <a href="#preview" class="mobile-nav-link" data-i18n="nav.preview">Live Preview</a>
+        <a href="#features" class="mobile-nav-link" data-i18n="nav.features">Features</a>
+        <a href="#pricing" class="mobile-nav-link" data-i18n="nav.pricing">Comparison &amp; Pricing</a>
+        <a href="#trial" class="mobile-nav-link" data-i18n="nav.faq">FAQ</a>
+      </div>
+      <div class="mobile-drawer-actions">
+        <a href="#trial" class="btn btn-secondary btn-sm" data-prefill-mode="demo" data-i18n="nav.demo">5-Min Demo</a>
+        <a href="#trial" class="btn btn-primary btn-sm" data-prefill-mode="trial" data-i18n="nav.trial">Get Trial License</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ======================================================================
+         SECTION 1: CALM HERO + BRIGHT WHITE INTERACTIVE APP PREVIEW
+         ====================================================================== -->
+    <section class="hero-section">
+      <div class="container">
+        <div class="hero-intro">
+          <div class="trust-pill">
+            <span class="live-dot" aria-hidden="true"></span>
+            <span data-i18n="hero.trust">Runs locally on Windows Server or VM in minutes &bull; 100% Offline &amp; Zero Cloud</span>
+          </div>
+
+          <h1 class="hero-title" data-i18n="hero.title">
+            On-Premise Switch Operations. Built for Clarity.
+          </h1>
+
+          <p class="hero-subtitle" data-i18n="hero.subtitle">
+            Monitor 10–200 multi-vendor switches with live hardware faceplates, stack health, encrypted credentials, and automated compliance reports — strictly inside your private network.
+          </p>
+
+          <div class="hero-cta-row">
+            <a href="#trial" class="btn btn-primary btn-lg" data-prefill-mode="trial" data-i18n="hero.ctaPrimary">
+              Get Trial License
+            </a>
+            <a href="#trial" class="btn btn-secondary btn-lg" data-prefill-mode="demo" data-i18n="hero.ctaDemo">
+              Book 5-Min Live Demo
+            </a>
+          </div>
+        </div>
+
+        <!-- Clean White Interactive Application Window -->
+        <div class="app-window" id="preview">
+          <div class="app-chrome">
+            <div class="chrome-dots" aria-hidden="true">
+              <span class="chrome-dot"></span>
+              <span class="chrome-dot"></span>
+              <span class="chrome-dot"></span>
+            </div>
+
+            <div class="chrome-url-bar">
+              <span class="chrome-lock" aria-hidden="true">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="4" y="11" width="16" height="10" rx="2" />
+                  <path d="M8 11V7a4 4 0 0 1 8 0v4" />
+                </svg>
+              </span>
+              <span id="stageUrlText">https://nocpilot.internal</span>
+            </div>
+
+            <div class="chrome-status">
+              <span class="live-dot" aria-hidden="true"></span>
+              <span data-i18n="stage.chromeStatus">Local &bull; 48 Switches Online</span>
+            </div>
+          </div>
+
+          <div class="app-shell">
+            <!-- White Left Sidebar -->
+            <aside class="app-sidebar" aria-label="Application Views">
+              <div>
+                <div class="sidebar-brand">
+                  <img
+                    src="/assets/aistudio/nocp-logo-full_879f5b20.png"
+                    alt="noc:pilot"
+                    class="sidebar-logo-img"
+                    height="22"
+                  />
+                </div>
+
+                <div class="sidebar-nav" role="tablist" aria-label="Interactive UI Preview Tabs">
+                  <button type="button" class="sidebar-btn" role="tab" data-stage-tab="switches" aria-selected="true" aria-controls="panel-switches">
+                    <span class="sidebar-btn-left">
+                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="2" y="5" width="20" height="6" rx="1.5" />
+                        <rect x="2" y="13" width="20" height="6" rx="1.5" />
+                        <line x1="6" y1="8" x2="6.01" y2="8" />
+                        <line x1="6" y1="16" x2="6.01" y2="16" />
+                      </svg>
+                      <span data-i18n="stage.tabSwitches">Switches</span>
+                    </span>
+                    <span class="sidebar-count">48</span>
+                  </button>
+
+                  <button type="button" class="sidebar-btn" role="tab" data-stage-tab="compliance" aria-selected="false" aria-controls="panel-compliance">
+                    <span class="sidebar-btn-left">
+                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                        <polyline points="9 12 11 14 15 10" />
+                      </svg>
+                      <span data-i18n="stage.tabCompliance">Compliance</span>
+                    </span>
+                    <span class="sidebar-count">94%</span>
+                  </button>
+
+                  <button type="button" class="sidebar-btn" role="tab" data-stage-tab="settings" aria-selected="false" aria-controls="panel-settings">
+                    <span class="sidebar-btn-left">
+                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="3" />
+                        <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09a1.65 1.65 0 0 0-1-1.51 1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09a1.65 1.65 0 0 0 1.51-1 1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33h.01a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82v.01a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z" />
+                      </svg>
+                      <span data-i18n="stage.tabSettings">Settings</span>
+                    </span>
+                    <span class="sidebar-count">LAN</span>
+                  </button>
+                </div>
+              </div>
+
+              <div class="sidebar-footer">
+                <span class="sidebar-footer-title ltr-inline">LOCAL APPLIANCE v5.9</span>
+                <span id="sidebarBindReadout" data-i18n="stage.sidebarNic">Private Management NIC</span>
+                <span data-i18n="stage.sidebarZeroCloud">Zero Outbound Cloud Calls</span>
+              </div>
+            </aside>
+
+            <!-- Light Main Viewport -->
+            <div class="app-viewport">
+              <!-- TAB 1: SWITCHES & LIGHT 24-PORT FACEPLATE -->
+              <div class="stage-panel" id="panel-switches" role="tabpanel">
+                <div class="stage-top-bar">
+                  <div>
+                    <div class="stage-heading">
+                      <span class="mono ltr-inline">CORE-SW-01</span>
+                      <span class="status-pill status-pill--ok ltr-inline">Cisco Catalyst 9300 &bull; 4-Unit Stack</span>
+                    </div>
+                    <p class="stage-sub" data-i18n="stage.faceplateHint">
+                      Hover or click any port to inspect VLAN, PoE draw, link speed, and connected device.
+                    </p>
+                  </div>
+                  <div class="faceplate-legend">
+                    <span class="status-pill status-pill--neutral" data-i18n="stage.badgeEnc">Encrypted Credentials</span>
+                    <span class="status-pill status-pill--err ltr-inline">1 Err-Disabled</span>
+                  </div>
+                </div>
+
+                <!-- Light-Styled 24-Port Switch Faceplate -->
+                <div class="faceplate-chassis" id="faceplateChassis">
+                  <div class="faceplate-meta">
+                    <span class="faceplate-model">C9300-24P-E // UNIT 1 MASTER // 192.168.10.11</span>
+                    <div class="faceplate-legend">
+                      <span class="legend-item"><span class="led-swatch led-swatch--up"></span>Up / PoE</span>
+                      <span class="legend-item"><span class="led-swatch led-swatch--sfp"></span>10G SFP+</span>
+                      <span class="legend-item"><span class="led-swatch led-swatch--err"></span>Err-Disabled</span>
+                      <span class="legend-item"><span class="led-swatch led-swatch--down"></span>Down</span>
+                    </div>
+                  </div>
+
+                  <div class="faceplate-rack">
+                    <div class="chassis-status-panel" aria-hidden="true">
+                      <div class="sys-led-row"><span>SYST</span><span class="sys-led"></span></div>
+                      <div class="sys-led-row"><span>POE</span><span class="sys-led"></span></div>
+                      <div class="sys-led-row"><span>MST</span><span class="sys-led"></span></div>
+                      <div class="sys-led-row"><span>PSU</span><span class="sys-led"></span></div>
+                    </div>
+
+                    <div class="ports-grid-24" id="portsGrid24" aria-label="24 Switch Ports"></div>
+                    <div class="sfp-grid-4" id="sfpGrid4" aria-label="4 10G SFP+ Uplinks"></div>
+                  </div>
+
+                  <div class="port-tooltip" id="portTooltip" role="status" aria-live="polite"></div>
+                </div>
+
+                <!-- Strictly Aligned White Fleet Table (Fixed Column Widths) -->
+                <div class="stage-table-wrap">
+                  <table class="stage-table">
+                    <colgroup>
+                      <col class="col-switch" />
+                      <col class="col-vendor" />
+                      <col class="col-ip" />
+                      <col class="col-ports" />
+                      <col class="col-status" />
+                    </colgroup>
+                    <thead>
+                      <tr>
+                        <th data-i18n="stage.colHost">Switch</th>
+                        <th data-i18n="stage.colVendor">Vendor &amp; Model</th>
+                        <th data-i18n="stage.colIp">Mgmt IP</th>
+                        <th data-i18n="stage.colStack">Ports Up</th>
+                        <th data-i18n="stage.colStatus">Status</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr>
+                        <td class="mono"><span class="ltr-inline">CORE-SW-01</span></td>
+                        <td><span class="ltr-inline">Cisco Catalyst 9300-24P</span></td>
+                        <td class="mono"><span class="ltr-inline">192.168.10.11</span></td>
+                        <td class="mono"><span class="ltr-inline">19 / 24</span></td>
+                        <td><span class="status-pill status-pill--err ltr-inline">Err-Disabled</span></td>
+                      </tr>
+                      <tr>
+                        <td class="mono"><span class="ltr-inline">DIST-ARUBA-02</span></td>
+                        <td><span class="ltr-inline">Aruba CX 6300M-48G</span></td>
+                        <td class="mono"><span class="ltr-inline">192.168.10.12</span></td>
+                        <td class="mono"><span class="ltr-inline">41 / 48</span></td>
+                        <td><span class="status-pill status-pill--warn ltr-inline">Unsaved Config</span></td>
+                      </tr>
+                      <tr>
+                        <td class="mono"><span class="ltr-inline">ACC-HUAWEI-04</span></td>
+                        <td><span class="ltr-inline">Huawei S5735-L48P4X</span></td>
+                        <td class="mono"><span class="ltr-inline">192.168.10.13</span></td>
+                        <td class="mono"><span class="ltr-inline">36 / 48</span></td>
+                        <td><span class="status-pill status-pill--ok ltr-inline">Healthy</span></td>
+                      </tr>
+                      <tr>
+                        <td class="mono"><span class="ltr-inline">DIST-FORTI-03</span></td>
+                        <td><span class="ltr-inline">FortiSwitch 448E-FPOE</span></td>
+                        <td class="mono"><span class="ltr-inline">192.168.10.14</span></td>
+                        <td class="mono"><span class="ltr-inline">38 / 48</span></td>
+                        <td><span class="status-pill status-pill--ok ltr-inline">Healthy</span></td>
+                      </tr>
+                      <tr>
+                        <td class="mono"><span class="ltr-inline">EDGE-MIKROTIK-05</span></td>
+                        <td><span class="ltr-inline">MikroTik CRS354-48P</span></td>
+                        <td class="mono"><span class="ltr-inline">192.168.10.15</span></td>
+                        <td class="mono"><span class="ltr-inline">29 / 48</span></td>
+                        <td><span class="status-pill status-pill--ok ltr-inline">Healthy</span></td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+
+              <!-- TAB 2: COMPLIANCE AUDIT -->
+              <div class="stage-panel" id="panel-compliance" role="tabpanel" hidden>
+                <div class="stage-top-bar">
+                  <div>
+                    <div class="stage-heading" data-i18n="stage.compTitle">Automated Switch Compliance Audit</div>
+                    <p class="stage-sub" data-i18n="stage.compSub">
+                      Continuous verification of encrypted access, unsaved running-configs, hardware health, and err-disabled ports.
+                    </p>
+                  </div>
+                  <button type="button" class="btn btn-primary btn-sm" id="exportPdfBtn" data-i18n="stage.exportPdf">
+                    Export PDF Report
+                  </button>
+                </div>
+
+                <div class="compliance-stage-grid">
+                  <div class="gauge-card">
+                    <div class="gauge-svg-wrap">
+                      <svg class="gauge-svg" viewBox="0 0 148 148" aria-label="Compliance Score 94%">
+                        <circle class="gauge-bg" cx="74" cy="74" r="60" />
+                        <circle class="gauge-fg" id="complianceGaugeArc" cx="74" cy="74" r="60" />
+                      </svg>
+                      <div class="gauge-center">
+                        <span class="gauge-pct">94%</span>
+                        <span class="gauge-sub" data-i18n="stage.auditReady">Audit Ready</span>
+                      </div>
+                    </div>
+                    <div class="vault-meta ltr-inline">48 Switches Verified</div>
+                    <div class="pdf-toast" id="pdfToast" hidden></div>
+                  </div>
+
+                  <div class="audit-rows">
+                    <div class="audit-row">
+                      <span data-i18n="stage.chk1">Encrypted SNMP &amp; SSH Credentials</span>
+                      <span class="status-pill status-pill--ok ltr-inline">48 / 48 Pass</span>
+                    </div>
+                    <div class="audit-row">
+                      <span data-i18n="stage.chk2">Unsaved Running-Config Drift</span>
+                      <span class="status-pill status-pill--warn ltr-inline">1 Unsaved Config</span>
+                    </div>
+                    <div class="audit-row">
+                      <span data-i18n="stage.chk3">Dual PSU, Fans &amp; Thermal (&lt; 55&deg;C)</span>
+                      <span class="status-pill status-pill--ok ltr-inline">48 / 48 Healthy</span>
+                    </div>
+                    <div class="audit-row">
+                      <span data-i18n="stage.chk4">Err-Disabled Port Watch</span>
+                      <span class="status-pill status-pill--err ltr-inline">1 Err-Disabled</span>
+                    </div>
+                    <div class="audit-row">
+                      <span data-i18n="stage.chk5">Reachability &amp; Polling SLA</span>
+                      <span class="status-pill status-pill--ok ltr-inline">100% Online</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- TAB 3: SETTINGS & LOCAL NETWORK BINDING -->
+              <div class="stage-panel" id="panel-settings" role="tabpanel" hidden>
+                <div class="stage-top-bar">
+                  <div>
+                    <div class="stage-heading" data-i18n="stage.setTitle">Local Network Binding &amp; Credential Vault</div>
+                    <p class="stage-sub" data-i18n="stage.setSub">
+                      Manage encrypted credential profiles and pin the web console strictly to your private management NIC.
+                    </p>
+                  </div>
+                  <span class="status-pill status-pill--neutral ltr-inline">AES-256 Local Vault</span>
+                </div>
+
+                <div class="settings-stage-grid">
+                  <div class="stage-subcard">
+                    <div class="stage-subcard-title" data-i18n="stage.vaultTitle">Encrypted Credential Profiles</div>
+                    <div class="vault-list">
+                      <div class="vault-item">
+                        <div>
+                          <div class="vault-name ltr-inline">Campus-Core-Profile</div>
+                          <div class="vault-meta">SNMP &amp; SSH &bull; 24 Switches</div>
+                        </div>
+                        <span class="status-pill status-pill--ok ltr-inline">Encrypted</span>
+                      </div>
+                      <div class="vault-item">
+                        <div>
+                          <div class="vault-name ltr-inline">Branch-SSH-Profile</div>
+                          <div class="vault-meta">SSH Key &bull; 16 Switches</div>
+                        </div>
+                        <span class="status-pill status-pill--ok ltr-inline">Encrypted</span>
+                      </div>
+                      <div class="vault-item">
+                        <div>
+                          <div class="vault-name ltr-inline">Access-Switch-Profile</div>
+                          <div class="vault-meta">Read-Only &bull; 8 Switches</div>
+                        </div>
+                        <span class="status-pill status-pill--ok ltr-inline">Encrypted</span>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="stage-subcard">
+                    <div class="stage-subcard-title" data-i18n="stage.bindTitle">Local Network Interface</div>
+                    <label for="stageBindSelect" class="vault-meta" data-i18n="stage.bindLabel">
+                      Choose local Windows network interface:
+                    </label>
+                    <select id="stageBindSelect" class="light-select">
+                      <option value="mgmt" selected>Private Management NIC (VLAN)</option>
+                      <option value="oob">Isolated Out-of-Band NIC</option>
+                      <option value="all">All Local Private Interfaces</option>
+                    </select>
+                    <button type="button" class="btn btn-primary btn-sm btn-block" id="stageSaveBindBtn" data-i18n="stage.bindBtn">
+                      Save &amp; Apply Binding
+                    </button>
+                    <div class="bind-feedback" id="stageBindFeedback" aria-live="polite"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         SECTION 2: CLEAN SUPPORTED VENDORS STRIP
+         ====================================================================== -->
+    <section class="vendors-strip" aria-label="Supported Switch Vendors">
+      <div class="container">
+        <p class="vendors-label" data-i18n="vendors.label">
+          NATIVE MULTI-VENDOR SUPPORT OUT OF THE BOX
+        </p>
+        <div class="vendors-pills">
+          <div class="vendor-pill">
+            <span class="vendor-pill-name ltr-inline">Cisco</span>
+            <span class="vendor-pill-os ltr-inline">IOS / IOS-XE / NX-OS</span>
+          </div>
+          <div class="vendor-pill">
+            <span class="vendor-pill-name ltr-inline">Aruba</span>
+            <span class="vendor-pill-os ltr-inline">AOS-CX / AOS-S</span>
+          </div>
+          <div class="vendor-pill">
+            <span class="vendor-pill-name ltr-inline">Huawei</span>
+            <span class="vendor-pill-os ltr-inline">VRP</span>
+          </div>
+          <div class="vendor-pill">
+            <span class="vendor-pill-name ltr-inline">FortiSwitch</span>
+            <span class="vendor-pill-os ltr-inline">FortiOS</span>
+          </div>
+          <div class="vendor-pill">
+            <span class="vendor-pill-name ltr-inline">MikroTik</span>
+            <span class="vendor-pill-os ltr-inline">RouterOS / SwOS</span>
+          </div>
+          <div class="vendor-pill">
+            <span class="vendor-pill-name ltr-inline">Ubiquiti</span>
+            <span class="vendor-pill-os ltr-inline">UniFi / EdgeSwitch</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         SECTION 3: 4 CALM VISUAL FEATURE CARDS (2x2 WHITE GRID)
+         ====================================================================== -->
+    <section class="section section--slate" id="features">
+      <div class="container">
+        <div class="section-header section-header--center">
+          <span class="section-kicker" data-i18n="feat.kicker">BUILT FOR SWITCH OPERATIONS</span>
+          <h2 class="section-title" data-i18n="feat.title">
+            Everything your NOC needs — zero bloat.
+          </h2>
+          <p class="section-desc" data-i18n="feat.desc">
+            Designed specifically for campus switching teams running 10 to 200+ switches locally on Windows Server or VM.
+          </p>
+        </div>
+
+        <div class="features-grid">
+          <!-- Feature 1: Multi-Vendor & Stacking -->
+          <article class="feature-card">
+            <div class="feature-head">
+              <span class="icon-box icon-box--sage" aria-hidden="true">
+                <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="4" width="18" height="5" rx="1.5" />
+                  <rect x="3" y="10" width="18" height="5" rx="1.5" />
+                  <rect x="3" y="16" width="18" height="5" rx="1.5" />
+                </svg>
+              </span>
+              <div>
+                <h3 data-i18n="feat.c1Title">Multi-Vendor &amp; Stacking</h3>
+                <p data-i18n="feat.c1Desc">
+                  Inspect each stack member’s CPU, temperature, dual PSU health, and live PoE power budget in one unified dashboard.
+                </p>
+              </div>
+            </div>
+
+            <div class="mini-ui" aria-label="Stack Member Telemetry Preview">
+              <div class="mini-row">
+                <strong class="mono ltr-inline">Unit 1 &bull; Master</strong>
+                <span class="mini-row-meta ltr-inline">CPU 18% &bull; 38&deg;C</span>
+                <span class="status-pill status-pill--ok ltr-inline">PSU 2/2</span>
+              </div>
+              <div class="mini-row">
+                <strong class="mono ltr-inline">Unit 2 &bull; Standby</strong>
+                <span class="mini-row-meta ltr-inline">CPU 14% &bull; 37&deg;C</span>
+                <span class="status-pill status-pill--ok ltr-inline">PSU 2/2</span>
+              </div>
+              <div class="poe-bar-wrap">
+                <div class="poe-bar-head">
+                  <span>PoE+ Stack Budget</span>
+                  <span>340W / 740W</span>
+                </div>
+                <div class="poe-track"><div class="poe-fill"></div></div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Feature 2: Encrypted Credential Profiles -->
+          <article class="feature-card">
+            <div class="feature-head">
+              <span class="icon-box" aria-hidden="true">
+                <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="4" y="11" width="16" height="10" rx="2" />
+                  <path d="M8 11V7a4 4 0 0 1 8 0v4" />
+                </svg>
+              </span>
+              <div>
+                <h3 data-i18n="feat.c2Title">Encrypted Credential Profiles</h3>
+                <p data-i18n="feat.c2Desc">
+                  Store SNMP and SSH credentials locally with AES-256 encryption and apply updates across dozens of switches in one click.
+                </p>
+              </div>
+            </div>
+
+            <div class="mini-ui" aria-label="Encrypted Vault Preview">
+              <div class="mini-row">
+                <strong class="mono ltr-inline">Campus-Core-Profile</strong>
+                <span class="status-pill status-pill--ok ltr-inline">AES-256 Local</span>
+              </div>
+              <div class="vault-targets">
+                <div class="vault-chip"><strong>18</strong>Cisco</div>
+                <div class="vault-chip"><strong>11</strong>Aruba</div>
+                <div class="vault-chip"><strong>19</strong>Other</div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Feature 3: 1-Click Security & Compliance PDF -->
+          <article class="feature-card">
+            <div class="feature-head">
+              <span class="icon-box icon-box--sage" aria-hidden="true">
+                <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                  <polyline points="9 12 11 14 15 10" />
+                </svg>
+              </span>
+              <div>
+                <h3 data-i18n="feat.c3Title">1-Click Security &amp; Compliance PDF</h3>
+                <p data-i18n="feat.c3Desc">
+                  Automatically catch unsaved running-configs, err-disabled ports, and export audit-ready compliance PDFs anytime.
+                </p>
+              </div>
+            </div>
+
+            <div class="mini-ui" aria-label="Compliance Alerts Preview">
+              <div class="mini-row">
+                <strong class="mono ltr-inline">DIST-ARUBA-02</strong>
+                <span class="status-pill status-pill--warn ltr-inline">Unsaved Config</span>
+              </div>
+              <div class="mini-row">
+                <strong class="mono ltr-inline">CORE-SW-01 Gi1/0/18</strong>
+                <span class="status-pill status-pill--err ltr-inline">Err-Disabled</span>
+              </div>
+              <div class="mini-row">
+                <strong data-i18n="feat.pdfRow">Fleet Audit Report</strong>
+                <span class="status-pill status-pill--ok ltr-inline">PDF Ready (94%)</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Feature 4: Easy Local Network Binding -->
+          <article class="feature-card">
+            <div class="feature-head">
+              <span class="icon-box" aria-hidden="true">
+                <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="3" width="20" height="14" rx="2" />
+                  <line x1="8" y1="21" x2="16" y2="21" />
+                  <line x1="12" y1="17" x2="12" y2="21" />
+                </svg>
+              </span>
+              <div>
+                <h3 data-i18n="feat.c4Title">Easy Local Network Binding</h3>
+                <p data-i18n="feat.c4Desc">
+                  Pin the web console to your private management NIC directly from Settings — zero IIS or complex web server tuning.
+                </p>
+              </div>
+            </div>
+
+            <div class="mini-ui" aria-label="Local Network Binding Preview">
+              <div class="mini-row">
+                <span class="mini-row-meta" data-i18n="feat.bindRow1">Listen Interface</span>
+                <strong data-i18n="feat.bindVal1">Private Management NIC</strong>
+              </div>
+              <div class="mini-row">
+                <span class="mini-row-meta" data-i18n="feat.bindRow2">Network Scope</span>
+                <span class="status-pill status-pill--ok" data-i18n="feat.bindVal2">Private &amp; Domain Only</span>
+              </div>
+              <div class="mini-row">
+                <span class="mini-row-meta" data-i18n="feat.bindRow3">Storage Engine</span>
+                <span class="status-pill status-pill--neutral ltr-inline">100% Local SQLite</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         SECTION 4: CALM WHITE COMPARISON & SIZING TIERS
+         ====================================================================== -->
+    <section class="section section--white" id="pricing">
+      <div class="container">
+        <div class="section-header section-header--center">
+          <span class="section-kicker" data-i18n="cmp.kicker">COMPARISON &amp; SIZING</span>
+          <h2 class="section-title" data-i18n="cmp.title">
+            Simpler than legacy NMS. Transparent sizing by switch count.
+          </h2>
+          <p class="section-desc" data-i18n="cmp.desc">
+            Go live on a single Windows Server or VM in minutes — without database licensing, cloud subscriptions, or per-port fees.
+          </p>
+        </div>
+
+        <!-- Clean Pure-White Comparison Table -->
+        <div class="compare-wrap">
+          <div class="compare-scroll">
+            <table class="compare-table">
+              <thead>
+                <tr>
+                  <th data-i18n="cmp.colCriteria">Criteria</th>
+                  <th class="compare-col-brand">
+                    <span class="compare-brand-head">
+                      <span class="ltr-inline">noc:pilot</span>
+                      <span class="status-pill status-pill--ok" data-i18n="cmp.badgeRec">On-Premise</span>
+                    </span>
+                  </th>
+                  <th data-i18n="cmp.colLegacy">Legacy NMS &amp; DIY Tools</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td class="compare-criteria" data-i18n="cmp.r1Name">Setup &amp; Time to Value</td>
+                  <td class="compare-col-brand">
+                    <span class="check-soft">&#10003;</span>
+                    <span data-i18n="cmp.r1Brand">Runs locally on Windows Server or VM in minutes.</span>
+                  </td>
+                  <td class="compare-muted" data-i18n="cmp.r1Legacy">Days or weeks tuning MIBs, databases, and complex templates.</td>
+                </tr>
+                <tr>
+                  <td class="compare-criteria" data-i18n="cmp.r2Name">Faceplates &amp; Stacking</td>
+                  <td class="compare-col-brand">
+                    <span class="check-soft">&#10003;</span>
+                    <span data-i18n="cmp.r2Brand">Live 24/48-port switch faceplates, stack units &amp; PoE budgets included.</span>
+                  </td>
+                  <td class="compare-muted" data-i18n="cmp.r2Legacy">Raw interface tables or costly add-on modules.</td>
+                </tr>
+                <tr>
+                  <td class="compare-criteria" data-i18n="cmp.r3Name">Compliance &amp; Config Drift</td>
+                  <td class="compare-col-brand">
+                    <span class="check-soft">&#10003;</span>
+                    <span data-i18n="cmp.r3Brand">Built-in Unsaved Config &amp; Err-Disabled checks with 1-click PDF export.</span>
+                  </td>
+                  <td class="compare-muted" data-i18n="cmp.r3Legacy">Requires external backup tools or higher enterprise tiers.</td>
+                </tr>
+                <tr>
+                  <td class="compare-criteria" data-i18n="cmp.r4Name">Privacy &amp; Licensing</td>
+                  <td class="compare-col-brand">
+                    <span class="check-soft">&#10003;</span>
+                    <span data-i18n="cmp.r4Brand">100% offline, local SQLite database, and Hardware-ID license key.</span>
+                  </td>
+                  <td class="compare-muted" data-i18n="cmp.r4Legacy">Heavy SQL Server licensing or mandatory cloud check-ins.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- 3 Refined White Switch Sizing Tiers -->
+        <div class="tiers-grid">
+          <article class="tier-card">
+            <div>
+              <div class="tier-name-row">
+                <h3 class="tier-name" data-i18n="price.t1Name">Starter NOC</h3>
+              </div>
+              <div class="tier-capacity" data-i18n="price.t1Cap">Up to 25 Switches</div>
+              <p class="tier-summary" data-i18n="price.t1Desc">
+                Ideal for single-site campuses, clinics, hotels, and branch offices.
+              </p>
+              <ul class="tier-features">
+                <li><span class="check-soft">&#10003;</span><span data-i18n="price.fAll">All 6 native switch vendors &amp; live faceplates</span></li>
+                <li><span class="check-soft">&#10003;</span><span data-i18n="price.fVault">Encrypted local SNMP &amp; SSH profiles</span></li>
+                <li><span class="check-soft">&#10003;</span><span data-i18n="price.fOffline">100% offline Hardware-ID license</span></li>
+              </ul>
+            </div>
+            <button type="button" class="btn btn-secondary btn-block" data-select-tier="10-25" data-i18n="price.t1Btn">
+              Request Starter Trial
+            </button>
+          </article>
+
+          <article class="tier-card tier-card--featured">
+            <div>
+              <div class="tier-name-row">
+                <h3 class="tier-name" data-i18n="price.t2Name">Growth NOC</h3>
+                <span class="status-pill status-pill--ok" data-i18n="price.popular">Most Popular</span>
+              </div>
+              <div class="tier-capacity" data-i18n="price.t2Cap">Up to 100 Switches</div>
+              <p class="tier-summary" data-i18n="price.t2Desc">
+                Built for multi-building hospitals, universities, and mid-size enterprise NOCs.
+              </p>
+              <ul class="tier-features">
+                <li><span class="check-soft">&#10003;</span><span data-i18n="price.fStack">Full stack-member health &amp; PoE budgets</span></li>
+                <li><span class="check-soft">&#10003;</span><span data-i18n="price.fPdf">Automated compliance &amp; inventory PDF reports</span></li>
+                <li><span class="check-soft">&#10003;</span><span data-i18n="price.fPriority">Priority engineering onboarding call</span></li>
+              </ul>
+            </div>
+            <button type="button" class="btn btn-primary btn-block" data-select-tier="26-100" data-i18n="price.t2Btn">
+              Request Growth Trial
+            </button>
+          </article>
+
+          <article class="tier-card">
+            <div>
+              <div class="tier-name-row">
+                <h3 class="tier-name" data-i18n="price.t3Name">Enterprise Campus</h3>
+              </div>
+              <div class="tier-capacity" data-i18n="price.t3Cap">Up to 200+ Switches</div>
+              <p class="tier-summary" data-i18n="price.t3Desc">
+                Designed for high-security, air-gapped government and industrial networks.
+              </p>
+              <ul class="tier-features">
+                <li><span class="check-soft">&#10003;</span><span data-i18n="price.fScale">High-scale polling tuned for 200+ switches</span></li>
+                <li><span class="check-soft">&#10003;</span><span data-i18n="price.fAirgap">Strict air-gapped licensing &amp; offline updates</span></li>
+                <li><span class="check-soft">&#10003;</span><span data-i18n="price.fDirect">Direct engineering support channel</span></li>
+              </ul>
+            </div>
+            <button type="button" class="btn btn-secondary btn-block" data-select-tier="101-200" data-i18n="price.t3Btn">
+              Request Enterprise Trial
+            </button>
+          </article>
+        </div>
+
+        <!-- Clean Light 3-Step Offline Hardware-ID Activation -->
+        <div class="activation-strip">
+          <h3 class="activation-title" data-i18n="price.actTitle">
+            Simple 3-Step Offline Activation &mdash; Zero Internet Needed on Your Server
+          </h3>
+          <div class="activation-steps">
+            <div class="act-step">
+              <span class="icon-box icon-box--sm mono">01</span>
+              <div>
+                <div class="act-step-title" data-i18n="price.act1Title">Install Locally</div>
+                <p class="act-step-desc" data-i18n="price.act1Desc">
+                  Launch on your Windows Server or VM in minutes and open the local web console in your browser.
+                </p>
+              </div>
+            </div>
+            <div class="act-step">
+              <span class="icon-box icon-box--sm mono">02</span>
+              <div>
+                <div class="act-step-title" data-i18n="price.act2Title">Copy Hardware ID</div>
+                <p class="act-step-desc" data-i18n="price.act2Desc">
+                  Copy your server’s unique Hardware ID directly from the local Settings page.
+                </p>
+              </div>
+            </div>
+            <div class="act-step">
+              <span class="icon-box icon-box--sm mono">03</span>
+              <div>
+                <div class="act-step-title" data-i18n="price.act3Title">Paste Signed Key</div>
+                <p class="act-step-desc" data-i18n="price.act3Desc">
+                  Apply your offline signed license key — verified locally with zero cloud calls.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         SECTION 5: SHORT FAQ (4 QUESTIONS) + TRIAL / 5-MIN DEMO REQUEST FORM
+         ====================================================================== -->
+    <section class="section section--slate" id="trial">
+      <div class="container">
+        <div class="faq-trial-grid">
+          <!-- Left: 4 Concise Technical FAQs -->
+          <div>
+            <div class="section-header">
+              <span class="section-kicker" data-i18n="faq.kicker">FREQUENTLY ASKED QUESTIONS</span>
+              <h2 class="section-title" data-i18n="faq.title">Quick technical answers</h2>
+              <p class="section-desc" data-i18n="faq.desc">
+                Clear details on offline security, lightweight requirements, and multi-vendor switch support.
+              </p>
+            </div>
+
+            <div class="faq-list">
+              <div class="faq-item" data-open="true">
+                <button type="button" class="faq-trigger" aria-expanded="true">
+                  <span data-i18n="faq.q1">Does noc:pilot require internet access or send data to the cloud?</span>
+                  <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="6 9 12 15 18 9" />
+                  </svg>
+                </button>
+                <div class="faq-answer" data-i18n="faq.a1">
+                  Never. It runs 100% locally on your Windows Server or VM with an embedded SQLite database and offline Hardware-ID licensing — built for private and air-gapped networks.
+                </div>
+              </div>
+
+              <div class="faq-item" data-open="false">
+                <button type="button" class="faq-trigger" aria-expanded="false">
+                  <span data-i18n="faq.q2">What server resources and network access are needed?</span>
+                  <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="6 9 12 15 18 9" />
+                  </svg>
+                </button>
+                <div class="faq-answer" hidden data-i18n="faq.a2">
+                  Any Windows Server 2019/2022 or Windows 10/11 VM with 2 vCPU and 4 GB RAM smoothly handles 10–200 switches. The web console runs strictly over your private management network with no external exposure.
+                </div>
+              </div>
+
+              <div class="faq-item" data-open="false">
+                <button type="button" class="faq-trigger" aria-expanded="false">
+                  <span data-i18n="faq.q3">Can it monitor mixed-vendor switches and stacked chassis together?</span>
+                  <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="6 9 12 15 18 9" />
+                  </svg>
+                </button>
+                <div class="faq-answer" hidden data-i18n="faq.a3">
+                  Yes. Cisco, Aruba, Huawei, FortiSwitch, MikroTik, and Ubiquiti switches work side-by-side in one inventory with live port faceplates, stack unit health, and PoE monitoring.
+                </div>
+              </div>
+
+              <div class="faq-item" data-open="false">
+                <button type="button" class="faq-trigger" aria-expanded="false">
+                  <span data-i18n="faq.q4">Are credentials encrypted and preserved during upgrades?</span>
+                  <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="6 9 12 15 18 9" />
+                  </svg>
+                </button>
+                <div class="faq-answer" hidden data-i18n="faq.a4">
+                  Yes. All SNMP and SSH credentials are stored locally with AES-256 encryption, and safe in-place upgrades automatically preserve your database, license, and network settings.
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Clean White Trial / 5-Min Demo Request Form -->
+          <div class="trial-card">
+            <div class="trial-card-head">
+              <h3 class="trial-card-title" id="trialCardTitle" data-i18n="form.title">
+                Request Trial License or 5-Min Demo
+              </h3>
+              <p class="trial-card-sub" data-i18n="form.sub">
+                Generate a ready-to-send request locally in your browser — copy it, send by email, or message on LinkedIn.
+              </p>
+            </div>
+
+            <form id="trialForm" novalidate>
+              <div class="form-grid">
+                <div class="field">
+                  <label for="reqName" class="field-label">
+                    <span data-i18n="form.name">Full Name</span> <span class="req-star">*</span>
+                  </label>
+                  <input
+                    type="text"
+                    id="reqName"
+                    name="name"
+                    class="field-input"
+                    required
+                    data-i18n-placeholder="form.namePh"
+                    placeholder="e.g. Tariq Al-Mansoor"
+                  />
+                  <span class="field-error" id="errName"></span>
+                </div>
+
+                <div class="field">
+                  <label for="reqEmail" class="field-label">
+                    <span data-i18n="form.email">Work Email</span> <span class="req-star">*</span>
+                  </label>
+                  <input
+                    type="email"
+                    id="reqEmail"
+                    name="email"
+                    class="field-input"
+                    required
+                    data-i18n-placeholder="form.emailPh"
+                    placeholder="name@company.com"
+                  />
+                  <span class="field-error" id="errEmail"></span>
+                </div>
+
+                <div class="field field--full">
+                  <label for="reqCompany" class="field-label">
+                    <span data-i18n="form.company">Company / Organization</span> <span class="req-star">*</span>
+                  </label>
+                  <input
+                    type="text"
+                    id="reqCompany"
+                    name="company"
+                    class="field-input"
+                    required
+                    data-i18n-placeholder="form.companyPh"
+                    placeholder="e.g. Gulf Medical Campus"
+                  />
+                  <span class="field-error" id="errCompany"></span>
+                </div>
+
+                <div class="field field--full">
+                  <span class="field-label" data-i18n="form.count">Managed Switch Count</span>
+                  <div class="tier-selector" role="group" aria-label="Switch Count Tier">
+                    <button type="button" class="tier-pick-btn" data-tier="10-25" aria-pressed="false">10–25</button>
+                    <button type="button" class="tier-pick-btn" data-tier="26-100" aria-pressed="true">26–100</button>
+                    <button type="button" class="tier-pick-btn" data-tier="101-200" aria-pressed="false">101–200</button>
+                  </div>
+                </div>
+
+                <div class="field field--full">
+                  <span class="field-label" data-i18n="form.vendors">Primary Switch Vendors</span>
+                  <div class="vendor-checks">
+                    <label class="vendor-check-lbl"><input type="checkbox" name="vendors" value="Cisco" checked /> <span>Cisco</span></label>
+                    <label class="vendor-check-lbl"><input type="checkbox" name="vendors" value="Aruba" checked /> <span>Aruba</span></label>
+                    <label class="vendor-check-lbl"><input type="checkbox" name="vendors" value="Huawei" /> <span>Huawei</span></label>
+                    <label class="vendor-check-lbl"><input type="checkbox" name="vendors" value="FortiSwitch" /> <span>FortiSwitch</span></label>
+                    <label class="vendor-check-lbl"><input type="checkbox" name="vendors" value="MikroTik" /> <span>MikroTik</span></label>
+                    <label class="vendor-check-lbl"><input type="checkbox" name="vendors" value="Ubiquiti" /> <span>Ubiquiti</span></label>
+                  </div>
+                  <span class="field-error" id="errVendors"></span>
+                </div>
+
+                <div class="field field--full">
+                  <label for="reqHwid" class="field-label" data-i18n="form.hwid">
+                    Hardware ID (Optional &mdash; for instant offline trial key)
+                  </label>
+                  <input
+                    type="text"
+                    id="reqHwid"
+                    name="hwid"
+                    class="field-input mono"
+                    data-i18n-placeholder="form.hwidPh"
+                    placeholder="e.g. NOCP-HWID-8F3A-91C2"
+                  />
+                </div>
+
+                <div class="field field--full">
+                  <label for="reqNotes" class="field-label" data-i18n="form.notes">
+                    Notes (Optional)
+                  </label>
+                  <textarea
+                    id="reqNotes"
+                    name="notes"
+                    class="field-textarea"
+                    data-i18n-placeholder="form.notesPh"
+                    placeholder="Preferred 5-min demo time, air-gapped environment, or switch models..."
+                  ></textarea>
+                </div>
+              </div>
+
+              <div class="form-submit-row">
+                <button type="submit" class="btn btn-primary btn-lg btn-block" data-i18n="form.submit">
+                  Generate Trial / Demo Request
+                </button>
+                <span class="form-hint" data-i18n="form.hint">
+                  Formatted locally in your browser &bull; Zero third-party trackers.
+                </span>
+              </div>
+            </form>
+
+            <!-- Light-Themed Generated Summary Output -->
+            <div class="summary-box" id="trialSummaryBox" hidden>
+              <span class="status-pill status-pill--ok" data-i18n="form.readyTag">&#10003; Request Ready</span>
+              <h4 class="trial-card-title" data-i18n="form.readyTitle">Send Your Trial / Demo Request</h4>
+              <pre class="summary-pre" id="summaryPre"></pre>
+              <div class="summary-btn-row">
+                <button type="button" class="btn btn-primary btn-sm" id="copyRequestBtn" data-i18n="form.copyBtn">
+                  Copy Request
+                </button>
+                <a href="#" class="btn btn-secondary btn-sm" id="mailtoRequestLink" data-i18n="form.emailBtn">
+                  Open in Email
+                </a>
+                <a
+                  href="https://www.linkedin.com/messaging/compose/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-secondary btn-sm"
+                  id="linkedinRequestLink"
+                  data-i18n="form.linkedinBtn"
+                >
+                  Message on LinkedIn
+                </a>
+                <button type="button" class="btn btn-secondary btn-sm" id="editRequestBtn" data-i18n="form.editBtn">
+                  Edit Details
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ======================================================================
+       MINIMAL PURE WHITE FOOTER
+       ====================================================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div>
+          <a href="#top" class="brand-link" aria-label="noc:pilot Home">
+            <img
+              src="/assets/aistudio/nocp-logo-full_879f5b20.png"
+              alt="noc:pilot"
+              class="brand-logo-img brand-logo-img--footer"
+              height="26"
+            />
+          </a>
+          <p class="footer-brand-desc" data-i18n="footer.desc">
+            100% on-premise Windows Server switch operations &amp; compliance platform for 10–200 switches. Zero cloud.
+          </p>
+        </div>
+
+        <nav class="footer-nav" aria-label="Footer Navigation">
+          <a href="#preview" data-i18n="nav.preview">Live Preview</a>
+          <a href="#features" data-i18n="nav.features">Features</a>
+          <a href="#pricing" data-i18n="nav.pricing">Comparison &amp; Pricing</a>
+          <a href="#trial" data-i18n="nav.faq">FAQ</a>
+          <a
+            href="https://www.linkedin.com/messaging/compose/"
+            target="_blank"
+            rel="noopener noreferrer"
+            data-i18n="footer.contact"
+          >
+            Request Trial / Contact via LinkedIn
+          </a>
+        </nav>
+      </div>
+
+      <div class="footer-bottom">
+        <span data-i18n="footer.copy">&copy; 2026 noc:pilot. Built for private on-premise network operations.</span>
+        <span class="mono ltr-inline">v5.9 &bull; Windows Server / VM &bull; On-Premise</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>
